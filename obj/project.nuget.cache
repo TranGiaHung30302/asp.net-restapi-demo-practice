@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "+86x2pgFRSs=",
+  "success": true,
+  "projectFilePath": "E:\\IT\\.NET Projects\\RestAPIDemo\\RestAPIDemo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ASUS TUF\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.11\\microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
+    "C:\\Users\\ASUS TUF\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
