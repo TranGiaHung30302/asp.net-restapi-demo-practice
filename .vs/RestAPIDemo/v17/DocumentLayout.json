@@ -11,16 +11,36 @@
       "RelativeMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|solutionrelative:restapidemo.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|e:\\it\\.net projects\\restapidemo\\data\\restapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|solutionrelative:data\\restapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|e:\\it\\.net projects\\restapidemo\\migrations\\20251218104532_book model added.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|solutionrelative:migrations\\20251218104532_book model added.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|e:\\it\\.net projects\\restapidemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|e:\\it\\.net projects\\restapidemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|e:\\it\\.net projects\\restapidemo\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|e:\\it\\.net projects\\restapidemo\\restapidemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|solutionrelative:restapidemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|e:\\it\\.net projects\\restapidemo\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|e:\\it\\.net projects\\restapidemo\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|e:\\it\\.net projects\\restapidemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EF15283F-9F6B-4C40-81ED-C199A4681FE4}|RestAPIDemo.csproj|e:\\it\\.net projects\\restapidemo\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -34,12 +54,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -48,14 +64,118 @@
               "RelativeDocumentMoniker": "Controllers\\BooksController.cs",
               "ToolTip": "E:\\IT\\.NET Projects\\RestAPIDemo\\Controllers\\BooksController.cs",
               "RelativeToolTip": "Controllers\\BooksController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAswH8AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-17T07:11:56.494Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RestAPIDemo.http",
+              "DocumentMoniker": "E:\\IT\\.NET Projects\\RestAPIDemo\\RestAPIDemo.http",
+              "RelativeDocumentMoniker": "RestAPIDemo.http",
+              "ToolTip": "E:\\IT\\.NET Projects\\RestAPIDemo\\RestAPIDemo.http",
+              "RelativeToolTip": "RestAPIDemo.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-17T06:48:53.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RestAPIContext.cs",
+              "DocumentMoniker": "E:\\IT\\.NET Projects\\RestAPIDemo\\Data\\RestAPIContext.cs",
+              "RelativeDocumentMoniker": "Data\\RestAPIContext.cs",
+              "ToolTip": "E:\\IT\\.NET Projects\\RestAPIDemo\\Data\\RestAPIContext.cs",
+              "RelativeToolTip": "Data\\RestAPIContext.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAwCMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:23:06.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "20251218104532_book model added.cs",
+              "DocumentMoniker": "E:\\IT\\.NET Projects\\RestAPIDemo\\Migrations\\20251218104532_book model added.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251218104532_book model added.cs",
+              "ToolTip": "E:\\IT\\.NET Projects\\RestAPIDemo\\Migrations\\20251218104532_book model added.cs",
+              "RelativeToolTip": "Migrations\\20251218104532_book model added.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T10:45:33.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\IT\\.NET Projects\\RestAPIDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\IT\\.NET Projects\\RestAPIDemo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:35:09.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\IT\\.NET Projects\\RestAPIDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\IT\\.NET Projects\\RestAPIDemo\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-18T07:20:54.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\IT\\.NET Projects\\RestAPIDemo\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "E:\\IT\\.NET Projects\\RestAPIDemo\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-18T07:41:39.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RestAPIDemo",
+              "DocumentMoniker": "E:\\IT\\.NET Projects\\RestAPIDemo\\RestAPIDemo.csproj",
+              "RelativeDocumentMoniker": "RestAPIDemo.csproj",
+              "ToolTip": "E:\\IT\\.NET Projects\\RestAPIDemo\\RestAPIDemo.csproj",
+              "RelativeToolTip": "RestAPIDemo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-18T07:22:47.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "E:\\IT\\.NET Projects\\RestAPIDemo\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "E:\\IT\\.NET Projects\\RestAPIDemo\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:46:32.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "Book.cs",
               "DocumentMoniker": "E:\\IT\\.NET Projects\\RestAPIDemo\\Models\\Book.cs",
               "RelativeDocumentMoniker": "Models\\Book.cs",
@@ -68,33 +188,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "RestAPIDemo.http",
-              "DocumentMoniker": "E:\\IT\\.NET Projects\\RestAPIDemo\\RestAPIDemo.http",
-              "RelativeDocumentMoniker": "RestAPIDemo.http",
-              "ToolTip": "E:\\IT\\.NET Projects\\RestAPIDemo\\RestAPIDemo.http",
-              "RelativeToolTip": "RestAPIDemo.http",
-              "ViewState": "AgIAABoAAAAAAAAAAADwvyIAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2025-12-17T06:48:53.729Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "E:\\IT\\.NET Projects\\RestAPIDemo\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
-              "ToolTip": "E:\\IT\\.NET Projects\\RestAPIDemo\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAQwA0AAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-17T06:46:32.906Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 10,
               "Title": "WeatherForecast.cs",
               "DocumentMoniker": "E:\\IT\\.NET Projects\\RestAPIDemo\\WeatherForecast.cs",
               "RelativeDocumentMoniker": "WeatherForecast.cs",
@@ -103,19 +197,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-17T06:58:50.588Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\IT\\.NET Projects\\RestAPIDemo\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "E:\\IT\\.NET Projects\\RestAPIDemo\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-17T06:35:09.12Z",
               "EditorCaption": ""
             }
           ]
